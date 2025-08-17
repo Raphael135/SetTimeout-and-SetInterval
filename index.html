@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>setTimeout and setInterval</title>
+    <style>
+      body {
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+      }
+
+      .start {
+        background: green;
+        color: #fff;
+        padding: 5rem 3.5rem 5rem 3.5rem;
+        font-size: 24px;
+        margin-right: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      .stop {
+        background: #ff5656;
+        color: #fff;
+        padding: 5rem 3.5rem 5rem 3.5rem;
+        font-size: 24px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Controle de tempo</h1>
+    <h2 id="temp">5</h2>
+    <button onclick="ativarContagem()" class="start">Ativar Contagem</button>
+    <button onclick="pararContagem()" class="stop">Parar Contemgem</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
